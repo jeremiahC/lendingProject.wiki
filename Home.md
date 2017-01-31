@@ -7,8 +7,13 @@ In this Repository, there three branches and this are:
 
 **Development Branch** - a branch that will be use for developers, where we can develop and edit files
 
-## Commiting files
+###  Commiting files
 
 1. When committing a file a developer must inform the team
 2. If two developers works on the same file they must communicate and discuss who goes first
 3. Pull first before Pushing your committed files.
+
+### File Naming
+
+* The File name must be understandable and relevant
+* use camel case for naming java/php files
