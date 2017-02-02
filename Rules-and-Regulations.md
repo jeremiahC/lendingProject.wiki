@@ -17,3 +17,8 @@ In this Repository, there three branches and this are:
 
 * The File name must be understandable and relevant
 * use camel case for naming java/php files
+
+### Development rules
+
+* Do git pull before doing creating/updating files.
+* a developer must inform other developer if he/she has committed a file.
