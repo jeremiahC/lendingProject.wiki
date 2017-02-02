@@ -1,4 +1,4 @@
-This page is an informative page for eclipse installation, errors and etc.
+### This page is an informative page for eclipse installation, errors and etc.
 
 ***
 
